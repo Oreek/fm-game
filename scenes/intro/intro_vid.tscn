@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://di2a76rtmqdt"]
+
+[ext_resource type="Script" uid="uid://bbcv5qxt2lyt4" path="res://scenes/intro/intro_vid.gd" id="1_hg2wh"]
+[ext_resource type="VideoStream" uid="uid://dtr8sklj8ec3i" path="res://assets/videos/intro.ogv" id="2_xkhaw"]
+
+[node name="IntroVid" type="Control" unique_id=525279726]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hg2wh")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1055686560]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1082844259]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_xkhaw")
+expand = true

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://yn4aa3odhw1k"]
+
+[ext_resource type="Script" uid="uid://m2d8p3d01885" path="res://scenes/intro/splash.gd" id="1_50j67"]
+[ext_resource type="Texture2D" uid="uid://c213vro0y13vd" path="res://assets/logos/shredder-logo.png" id="2_13jq6"]
+
+[node name="Splash" type="Control" unique_id=2073411604]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_50j67")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1174509858]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1693613323]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_13jq6")
+expand_mode = 1
+stretch_mode = 5

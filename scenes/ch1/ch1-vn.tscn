@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://mcuvulno35jv"]
+
+[ext_resource type="Script" uid="uid://bxbpbgbgt6b00" path="res://scenes/ch1/ch_1_vn.gd" id="1_lbok2"]
+
+[node name="Ch1Vn" type="Control" unique_id=1050312418]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lbok2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=782133108]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

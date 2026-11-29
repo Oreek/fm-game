@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://i5vgftpayinf"]
+
+[ext_resource type="Script" uid="uid://csx8oc14ka15" path="res://scenes/ch1/ch_1_begin.gd" id="1_434u6"]
+[ext_resource type="VideoStream" uid="uid://bk35bcbuwcyst" path="res://assets/videos/ch1-begin.ogv" id="1_mhaje"]
+
+[node name="Ch1Begin" type="Control" unique_id=1543397263]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_434u6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1379775238]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1645718357]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("1_mhaje")
+autoplay = true
+expand = true
